@@ -1,0 +1,4 @@
+#!/bin/bash
+
+export PYTHONPATH=lib
+python3 ./Legion.py $@
